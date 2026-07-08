@@ -4,7 +4,7 @@ let english = 50
 
 
 if (bangla < 33 || english < 33){
-    console.log("Fail");
+    console.log("F");
 }
 else if(bangla >= 33 && bangla <= 40){
     console.log("c");
